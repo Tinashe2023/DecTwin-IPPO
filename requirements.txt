@@ -61,7 +61,7 @@ python-dateutil==2.9.0.post0
 python-engineio==4.13.2
 python-socketio==5.16.3
 PyYAML==6.0.3
-ray==2.10.0
+ray==2.57.0
 referencing==0.37.0
 requests==2.34.2
 rich==15.0.0
